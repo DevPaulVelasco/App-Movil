@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "695774896007",
+    "project_id": "cuttrack",
+    "storage_bucket": "cuttrack.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695774896007:android:75c4ddb0e637c6afb07d22",
+        "android_client_info": {
+          "package_name": "com.example.cuttrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "695774896007-59921ul4g211895pjrestrjbkeok5git.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz_djaO1DxuIA1fumXtYw3X5l1mbMuj0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "695774896007-59921ul4g211895pjrestrjbkeok5git.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695774896007:android:ef27290304e0a629b07d22",
+        "android_client_info": {
+          "package_name": "com.pvcc.cuttrack2024"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "695774896007-59921ul4g211895pjrestrjbkeok5git.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz_djaO1DxuIA1fumXtYw3X5l1mbMuj0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "695774896007-59921ul4g211895pjrestrjbkeok5git.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
